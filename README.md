@@ -7,7 +7,8 @@ The aim of the project is to make practising coding feel like playing a game: in
 wins and visible progress keep beginners motivated.
 
 ## Demo
-Live site: _add your link here_
+<img width="1878" height="912" alt="image" src="https://github.com/user-attachments/assets/29fe7b47-e6b9-48d4-b5ee-ec992a5548de" />
+
 
 ## Features
 - 9 Python challenges across 3 levels (Easy, Medium, Hard), each checked by automated test cases
