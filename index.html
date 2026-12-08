@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Byte Breakers – Learn Python by Playing</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Byte&nbsp;<span>Breakers</span></h1>
+    <div class="stats">
+      <div class="rank" id="rankName"></div>
+      <div class="xpbar" aria-label="XP progress"><div id="xpFill"></div></div>
+      <div class="xptext" id="xpText"></div>
+      <div class="streak" id="streak"></div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <nav id="challengeList" aria-label="Challenges"></nav>
+
+    <main>
+      <section class="card" id="challenge">
+        <div class="tag" id="levelTag"></div>
+        <h2 id="title"></h2>
+        <p id="description"></p>
+
+        <label for="editor" class="label">Your Python code</label>
+        <textarea id="editor" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea>
+
+        <div class="buttons">
+          <button id="runBtn" class="primary">▶ Run tests</button>
+          <button id="hintBtn">💡 Hint (halves XP)</button>
+          <button id="resetBtn">↺ Reset code</button>
+        </div>
+        <div class="hint" id="hintBox" hidden></div>
+        <div class="status" id="status"></div>
+        <div id="results"></div>
+      </section>
+
+      <section class="card">
+        <h3>Badges</h3>
+        <div class="badges" id="badges"></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="challenges.js"></script>
+  <script src="runner.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
